@@ -1,15 +1,17 @@
 
 # Artistic Hong Kong Weather Visualization (Pygame Edition)
 
-This project transforms Hong Kong weather data (temperature and rainfall) into an artistic, animated visualization using Pygame. Temperature controls color and glowing particles, while rainfall drives water ripple lines and glowing effects.
+This project transforms Hong Kong weather data into an interactive, animated art piece using Pygame. The visualization features dynamic tentacle-like waves with glowing eyes that follow your mouse cursor, creating an organic, living representation of Hong Kong's weather patterns.
 
 ## Features
-- Fetches weather data from the Hong Kong Observatory API
-- Processes and cleans data with pandas
-- Visualizes data as dynamic animation using Pygame
-- Temperature mode: glowing color particles
-- Rainfall mode: water ripple lines with glow
-- Interactive mode switch button
+- Fetches real-time weather data from the Hong Kong Observatory API
+- Processes temperature and rainfall data with pandas
+- Creates animated tentacle waves that respond to weather conditions
+- Interactive eyes on tentacle tips that track mouse movement
+- Dynamic color schemes that change daily
+- Weather-driven animation speeds and tentacle lengths
+- Left-click center to advance through weather days
+- Right-click to pause/resume wave animations
 
 ## Usage
 1. Install dependencies: `pip install -r requirements.txt`
