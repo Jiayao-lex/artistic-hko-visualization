@@ -3,6 +3,7 @@ import pandas as pd
 import pygame
 import math
 import random
+import os
 
 # --- Data Acquisition ---
 API_URL = "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en"
@@ -32,7 +33,7 @@ BG_COLOR = (10, 10, 20)
 
 pygame.init()
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption('Hong Kong Weather Art - Water Ripple & Glow')
+pygame.display.set_caption('weather')
 clock = pygame.time.Clock()
 
 mode = 0  # 0: temperature (particles), 1: rainfall (waves)
@@ -170,7 +171,7 @@ while running:
     rain = rainfall[day]
     mouse_x, mouse_y = pygame.mouse.get_pos()
     endpoints = draw_waves(temp, rain, mouse_x, mouse_y, day)
-    title = f"Day {day+1}: Temp={temp}°C, Rainfall={rain}mm"
+    title = "weather"
     font = pygame.font.SysFont('Arial', 22)
     text = font.render(title, True, (255,255,255))
     screen.blit(text, (40, 30))
